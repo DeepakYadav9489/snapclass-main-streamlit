@@ -1,0 +1,21 @@
+# utilities
+numpy
+pandas
+
+# face recogination
+scikit-learn
+dlib-bin    # compile version -> wheels
+git+https://github.com/ageitgey/face_recognition
+setuptools<84.2.1
+
+
+# Database
+supabase
+bcrypt  # give hasting method
+
+segno
+pillow
+
+streamlit
+
+
