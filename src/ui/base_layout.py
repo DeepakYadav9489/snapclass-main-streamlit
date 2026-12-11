@@ -52,19 +52,21 @@ def style_base_layout():
             }
 
             
-            h1, h2, span {
+            h1, h2 {
                 font-family: "Climate Crisis", sans-serif !important;
                 font-variation-settings: "YEAR" 2019;
                 font-size: 2rem !important;
-                line-height: 2.5rem !important;
+                line-height: 2rem !important;
                 margin-bottom: 0 !important;
-                font_weight: 600 !important;
+                font_weight: 400 !important;
+                width: 100% !important;
             }
 
             
             h3, h4, p {
                 font-family: "Outfit", sans-serif !important;
             }
+
 
             button {
                 border-radius: 1.5rem  !important;
@@ -96,6 +98,7 @@ def style_base_layout():
             button:hover {
                 transform: scale(1.05)};
             }
+            
 
             
         </style>
