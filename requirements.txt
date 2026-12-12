@@ -6,7 +6,6 @@ scikit-learn
 # Face recognition
 dlib-bin
 face-recognition-models
-face-recognition
 
 # Database
 supabase
