@@ -4,6 +4,7 @@ pandas
 scikit-learn
 
 # Face recognition
+setuptools==81.0.0
 dlib-bin
 face-recognition-models
 
